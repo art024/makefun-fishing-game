@@ -1,8 +1,8 @@
 # Sunset Angler
 
-[![make.fun competition](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/competitions/best-fishing-game-20261213-1200)
-[![rank](https://make.fun/badge/github/art024/makefun-fishing-game/rank.svg)](https://make.fun/competitions/best-fishing-game-20261213-1200)
-[![reward](https://make.fun/badge/github/art024/makefun-fishing-game/reward.svg)](https://make.fun/competitions/best-fishing-game-20261213-1200)
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/art024/makefun-fishing-game/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/art024/makefun-fishing-game/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
 
 A 90-second sunset fishing game in one static HTML file: hold to charge a cast,
 release to throw, strike the instant the bobber plunges (beware fake nibbles),
